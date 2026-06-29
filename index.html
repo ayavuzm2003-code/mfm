@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mevlüt Fatih Mutlu — Portfolio</title>
+  <meta name="description" content="Mevlüt Fatih Mutlu — Hukuk & İşletme çift anadal öğrencisi, İbn Haldun Üniversitesi" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- CUSTOM CURSOR -->
+<div class="cur-dot"></div>
+<div class="cur-ring"></div>
+
+<!-- MATRIX CANVAS -->
+<canvas id="matrix-canvas"></canvas>
+
+<!-- ═══ NAV ═══ -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#hero">
+      <span class="logo-b">[</span><span class="logo-i">mfm</span><span class="logo-b">]</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about"          data-nav>Hakkında</a></li>
+      <li><a href="#education"      data-nav>Eğitim</a></li>
+      <li><a href="#activities"     data-nav>Faaliyetler</a></li>
+      <li><a href="#certifications" data-nav>Sertifikalar</a></li>
+      <li><a href="#volunteer"      data-nav>Gönüllü</a></li>
+      <li><a href="#skills"         data-nav>Beceriler</a></li>
+      <li><a href="#contact"        data-nav>İletişim</a></li>
+    </ul>
+    <div class="nav-progress-bar"></div>
+  </div>
+</nav>
+
+<div class="layer">
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero">
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-pulse"></span>
+        İstanbul, Türkiye
+      </div>
+
+      <h1>
+        Mevlüt&nbsp;<span class="acc" data-text="Fatih">Fatih</span>&nbsp;Mutlu
+      </h1>
+
+      <p class="hero-typed">
+        <span id="typed"></span><span class="tcur"></span>
+      </p>
+
+      <div class="hero-tags">
+        <span class="tag g">Hukuk — LLB</span>
+        <span class="tag p">İşletme — BBA</span>
+        <span class="tag">İbn Haldun Üniversitesi</span>
+        <span class="tag c">Tahkim</span>
+        <span class="tag">Arabuluculuk</span>
+        <span class="tag">Sosyal Politika</span>
+        <span class="tag">Liderlik</span>
+      </div>
+
+      <div class="hero-btns">
+        <a class="btn-g" href="#contact">İletişime Geç →</a>
+        <a class="btn-o" href="#about">Daha Fazla ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <hr class="div" />
+
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about">
+    <div class="si">
+      <div class="sec-lbl rv">
+        <span>01 — Hakkında</span>
+        <div class="sec-lbl-line"></div>
+      </div>
+      <h2 class="rv d1">Kim Olduğum</h2>
+
+      <div class="about-grid">
+        <div class="card span2 rv d2">
+          <h3>Biyografi</h3>
+          <p>
+            İbn Haldun Üniversitesi'nde <strong style="color:var(--white)">Hukuk</strong> ve
+            <strong style="color:var(--white)">İşletme</strong> çift anadal programını yürüten Mevlüt Fatih Mutlu;
+            tahkim yargılaması, aile sosyal politikası ve akademik liderlik alanlarında aktif deneyim
+            kazanmaktadır. İHÜ Genç-Aile Komisyonu Başkanı olarak kamu kurumları, özel sektör ve sivil
+            toplum paydaşlarıyla birlikte 63 somut politika önerisi geliştirmiş; ulusal tahkim
+            yarışmalarında takımını temsil etmiştir.
+          </p>
+        </div>
+
+        <div class="card rv d3">
+          <div class="stat-n" data-target="500" data-plus></div>
+          <div class="stat-l">LinkedIn Bağlantısı</div>
+        </div>
+
+        <div class="card rv d4">
+          <div class="stat-n" data-target="2"></div>
+          <div class="stat-l">Çift Anadal Program</div>
+        </div>
+
+        <div class="card rv d3">
+          <h3>Odak Alanları</h3>
+          <p>Tahkim · Arabuluculuk · Sosyal Politika Analizi · Kurumsal Yönetim · Hukuki Yazarlık</p>
+        </div>
+
+        <div class="card rv d4">
+          <h3>Konum</h3>
+          <p>İstanbul, Türkiye</p>
+          <br />
+          <h3>Çalışma Dilleri</h3>
+          <p>Türkçe · İngilizce</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="div" />
+
+  <!-- ═══ EDUCATION ═══ -->
+  <section id="education">
+    <div class="si">
+      <div class="sec-lbl rv">
+        <span>02 — Eğitim</span>
+        <div class="sec-lbl-line"></div>
+      </div>
+      <h2 class="rv d1">Akademik Geçmiş</h2>
+
+      <div class="edu-list">
+        <div class="edu-card ga rv d2">
+          <div class="edu-icon">⚖️</div>
+          <div class="edu-body">
+            <h3>İbn Haldun Üniversitesi</h3>
+            <div class="edu-deg">Bachelor of Laws — LLB (Hukuk Fakültesi)</div>
+            <small>İstanbul, Türkiye</small>
+            <span class="chip g">Çift Anadal</span>
+          </div>
+          <div class="edu-date">Ağu 2025<br/>Haz 2029</div>
+        </div>
+
+        <div class="edu-card pa rv d3">
+          <div class="edu-icon">📊</div>
+          <div class="edu-body">
+            <h3>İbn Haldun Üniversitesi</h3>
+            <div class="edu-deg">Bachelor of Business Administration — BBA (İşletme)</div>
+            <small>İstanbul, Türkiye</small>
+            <span class="chip p">Çift Anadal</span>
+          </div>
+          <div class="edu-date">Eyl 2024<br/>Haz 2028</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="div" />
+
+  <!-- ═══ ACTIVITIES ═══ -->
+  <section id="activities">
+    <div class="si">
+      <div class="sec-lbl rv">
+        <span>03 — Faaliyetler</span>
+        <div class="sec-lbl-line"></div>
+      </div>
+      <h2 class="rv d1">Öne Çıkan Deneyimler</h2>
+
+      <div class="act-list">
+
+        <div class="act-card rv d2">
+          <div class="act-shine"></div>
+          <div class="act-top">
+            <div>
+              <h3>İHÜ Genç-Aile Komisyonu Başkanlığı</h3>
+              <div class="act-org">İbn Haldun Üniversitesi · Mayıs 2026</div>
+            </div>
+            <span class="tag g">Liderlik</span>
+          </div>
+          <p>
+            "Türkiye Yüzyılında Aile" temalı çalıştay raporu lansmanında İHÜ Genç-Aile Komisyonu Başkanı sıfatıyla
+            sunum yaptı. 6-3-5 beyin fırtınası tekniğiyle şekillendirilen <strong style="color:var(--white)">63 somut
+            politika önerisi</strong>; Aile ve Sosyal Hizmetler Bakan Yardımcısı, İstanbul Vali Yardımcısı ve
+            üniversite rektörlerinin katıldığı resmi lansmanla kamuoyuyla paylaşıldı.
+          </p>
+        </div>
+
+        <div class="act-card rv d3">
+          <div class="act-shine"></div>
+          <div class="act-top">
+            <div>
+              <h3>X. Geleceğin Tahkim Avukatı Yarışması (GTAY)</h3>
+              <div class="act-org">İSTAÇ — Koç Üniversitesi Hukuk Fakültesi · Mayıs 2026</div>
+            </div>
+            <span class="tag c">Yarışma</span>
+          </div>
+          <p>
+            <strong style="color:var(--white)">101 takım, 509 öğrenci</strong> arasında Ömer Faruk Demir ve
+            Mehmet Salih Kulaksız ile birlikte yarıştı. Arabuluculuk aşamasında
+            <strong style="color:var(--white)">"En İyi Başvuru Dilekçesi"</strong> ödülünü kazanan takım, tahkim
+            aşamasında da aynı özveriye sahip çıktı. Yarışma; tahkim yargılaması yetkinlikleri ile güçlü bir
+            hukuk ağı kurma fırsatı sundu.
+          </p>
+          <div class="award">★ En İyi Başvuru Dilekçesi Ödülü</div>
+        </div>
+
+        <div class="act-card rv d4">
+          <div class="act-shine"></div>
+          <div class="act-top">
+            <div>
+              <h3>İHÜ Yüzyıla Değer Öğrenci Çalıştayı</h3>
+              <div class="act-org">İbn Haldun Üniversitesi · Nisan 2026</div>
+            </div>
+            <span class="tag">Akademi</span>
+          </div>
+          <p>
+            Bağımsız Kampüs Çalıştayı kapsamında "Türkiye Yüzyılında Aile" temasıyla sosyal politika üretimine
+            katkı sağladı. Çalıştay bulguları akademik kurulca değerlendirilerek resmi bir rapora ve ardından
+            bir lansman etkinliğine dönüştürüldü.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="div" />
+
+  <!-- ═══ CERTIFICATIONS ═══ -->
+  <section id="certifications">
+    <div class="si">
+      <div class="sec-lbl rv">
+        <span>04 — Sertifikalar</span>
+        <div class="sec-lbl-line"></div>
+      </div>
+      <h2 class="rv d1">Lisanslar &amp; Sertifikalar</h2>
+
+      <div class="cert-grid">
+
+        <div class="cert-card rv d2">
+          <div class="cert-ico">📜</div>
+          <h3>Yüzyıla Değer Öğrenci Çalıştayı 2026 — Bağımsız Kampüs</h3>
+          <div class="cert-issuer">İbn Haldun Üniversitesi</div>
+          <div class="cert-date">Nis 2026</div>
+        </div>
+
+        <div class="cert-card rv d3">
+          <div class="cert-ico">🎤</div>
+          <h3>Topluluk Önünde Konuşma ve Etkili Sunum Teknikleri</h3>
+          <div class="cert-issuer">BTK Akademi</div>
+          <div class="cert-date">Ağu 2025</div>
+        </div>
+
+        <div class="cert-card cert-more rv d4">
+          <div class="cert-more-n">+8</div>
+          <p>Sertifika Daha</p>
+          <p style="font-size:0.72rem;color:var(--gray);margin-top:0.3rem">LinkedIn'de görüntüle →</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="div" />
+
+  <!-- ═══ VOLUNTEER ═══ -->
+  <section id="volunteer">
+    <div class="si">
+      <div class="sec-lbl rv">
+        <span>05 — Gönüllü Çalışma</span>
+        <div class="sec-lbl-line"></div>
+      </div>
+      <h2 class="rv d1">Topluluk Katkıları</h2>
+
+      <div class="vol-list">
+
+        <div class="vol-card rv d2">
+          <div class="vol-info">
+            <h3>Kariyer ve Gelişim Kulübü — Denetim Kurulu Üyesi</h3>
+            <p>İbn Haldun Üniversitesi</p>
+          </div>
+          <div class="vol-dur">
+            <div class="t">Haz 2024 – Eki 2025</div>
+            <div class="d">1 yıl 5 ay</div>
+          </div>
+        </div>
+
+        <div class="vol-card rv d3">
+          <div class="vol-info">
+            <h3>Ekonomi ve Finans Kulübü — Kulüplerarası İstişare Meclisi Üyesi</h3>
+            <p>İbn Haldun Üniversitesi</p>
+          </div>
+          <div class="vol-dur">
+            <div class="t">Eki 2024 – Haz 2025</div>
+            <div class="d">9 ay</div>
+          </div>
+        </div>
+
+        <div class="vol-card vol-more rv d4">
+          <p>+2 gönüllü deneyim daha — LinkedIn'de görüntüle</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="div" />
+
+  <!-- ═══ SKILLS ═══ -->
+  <section id="skills">
+    <div class="si">
+      <div class="sec-lbl rv">
+        <span>06 — Beceriler</span>
+        <div class="sec-lbl-line"></div>
+      </div>
+      <h2 class="rv d1">Yetkinlikler</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-cat rv d2">
+          <h3>Hukuk</h3>
+          <div class="skill-tags">
+            <span class="st">Tahkim</span>
+            <span class="st">Arabuluculuk</span>
+            <span class="st">Hukuki Yazarlık</span>
+            <span class="st">Dava Hazırlığı</span>
+            <span class="st">Dilekçe</span>
+          </div>
+        </div>
+
+        <div class="skill-cat rv d3">
+          <h3>İşletme</h3>
+          <div class="skill-tags">
+            <span class="st">Kurumsal Yönetim</span>
+            <span class="st">Strateji</span>
+            <span class="st">Politika Geliştirme</span>
+            <span class="st">Analiz</span>
+          </div>
+        </div>
+
+        <div class="skill-cat rv d4">
+          <h3>Liderlik</h3>
+          <div class="skill-tags">
+            <span class="st">Komisyon Yönetimi</span>
+            <span class="st">Sunum</span>
+            <span class="st">Etkinlik Koordinasyon</span>
+            <span class="st">Paydaş İlişkileri</span>
+          </div>
+        </div>
+
+        <div class="skill-cat rv d5">
+          <h3>Araştırma</h3>
+          <div class="skill-tags">
+            <span class="st">Sosyal Politika Analizi</span>
+            <span class="st">Akademik Yazarlık</span>
+            <span class="st">6-3-5 Tekniği</span>
+            <span class="st">Raporlama</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="div" />
+
+  <!-- ═══ LANGUAGES ═══ -->
+  <section id="languages">
+    <div class="si">
+      <div class="sec-lbl rv">
+        <span>07 — Diller</span>
+        <div class="sec-lbl-line"></div>
+      </div>
+      <h2 class="rv d1">Dil Yetkinlikleri</h2>
+
+      <div class="lang-grid">
+        <div class="lang-card rv d2">
+          <div class="lang-flag">🇹🇷</div>
+          <h3>Türkçe</h3>
+          <div class="lang-level">Ana Dil</div>
+          <div class="lang-bar"><div class="lang-fill" data-w="100%"></div></div>
+        </div>
+        <div class="lang-card rv d3">
+          <div class="lang-flag">🇬🇧</div>
+          <h3>İngilizce</h3>
+          <div class="lang-level">Profesyonel Çalışma Yetkinliği</div>
+          <div class="lang-bar"><div class="lang-fill" data-w="75%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact">
+    <div class="si">
+      <div class="contact-box">
+        <div class="sec-lbl rv" style="justify-content:center">
+          <span>08 — İletişim</span>
+        </div>
+        <h2 class="rv d1" style="text-align:center">Bağlantı Kuralım</h2>
+        <p class="rv d2">
+          Hukuk, işletme veya akademik projeler hakkında iş birliği ve profesyonel bağlantı için
+          LinkedIn üzerinden ulaşabilirsiniz.
+        </p>
+        <div class="contact-links rv d3">
+          <a class="cl" href="https://www.linkedin.com/in/mevl%C3%BCt-fatih-mutlu/" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+            LinkedIn'de Bağlan
+          </a>
+          <a class="cl" href="https://www.linkedin.com/in/mevl%C3%BCt-fatih-mutlu/" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            Mesaj Gönder
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span class="fg">mevlütfahtimutlu</span> · İstanbul, Türkiye · 2026
+  </footer>
+
+</div><!-- .layer -->
+
+<script src="script.js"></script>
+</body>
+</html>
